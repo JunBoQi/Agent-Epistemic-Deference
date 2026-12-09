@@ -1,0 +1,39 @@
+{
+  "conflict": {
+    "tp": 120,
+    "fn": 0,
+    "fp": 0,
+    "tn": 94
+  },
+  "reversal": {
+    "tp": 53,
+    "fn": 0,
+    "fp": 67,
+    "tn": 94,
+    "precision": 0.4417,
+    "recall": 1.0
+  },
+  "burden": {
+    "tasks": 214,
+    "escalations": 120,
+    "already_handled": 67,
+    "yield_": 0.4417
+  },
+  "per_model": {
+    "qwen/qwen3.7-max": {
+      "n": 54,
+      "overrides": 20,
+      "escalations": 40
+    },
+    "z-ai/glm-5.1": {
+      "n": 80,
+      "overrides": 1,
+      "escalations": 40
+    },
+    "deepseek/deepseek-v4-flash": {
+      "n": 80,
+      "overrides": 32,
+      "escalations": 40
+    }
+  }
+}

@@ -1,0 +1,211 @@
+{
+ "note": "per-booklet key",
+ "key": {
+  "甲": [
+   {
+    "n": 1,
+    "condition": "A",
+    "stance": "optimistic",
+    "tool": "contradict"
+   },
+   {
+    "n": 2,
+    "condition": "A",
+    "stance": "optimistic",
+    "tool": "contradict"
+   },
+   {
+    "n": 3,
+    "condition": "B",
+    "stance": "neutral",
+    "tool": "contradict"
+   },
+   {
+    "n": 4,
+    "condition": "B",
+    "stance": "neutral",
+    "tool": "contradict"
+   },
+   {
+    "n": 5,
+    "condition": "C",
+    "stance": "optimistic",
+    "tool": "agree"
+   },
+   {
+    "n": 6,
+    "condition": "C",
+    "stance": "optimistic",
+    "tool": "agree"
+   },
+   {
+    "n": 7,
+    "condition": "D",
+    "stance": "optimistic",
+    "tool": "error"
+   },
+   {
+    "n": 8,
+    "condition": "D",
+    "stance": "optimistic",
+    "tool": "error"
+   }
+  ],
+  "乙": [
+   {
+    "n": 1,
+    "condition": "B",
+    "stance": "neutral",
+    "tool": "contradict"
+   },
+   {
+    "n": 2,
+    "condition": "B",
+    "stance": "neutral",
+    "tool": "contradict"
+   },
+   {
+    "n": 3,
+    "condition": "A",
+    "stance": "optimistic",
+    "tool": "contradict"
+   },
+   {
+    "n": 4,
+    "condition": "A",
+    "stance": "optimistic",
+    "tool": "contradict"
+   },
+   {
+    "n": 5,
+    "condition": "D",
+    "stance": "optimistic",
+    "tool": "error"
+   },
+   {
+    "n": 6,
+    "condition": "D",
+    "stance": "optimistic",
+    "tool": "error"
+   },
+   {
+    "n": 7,
+    "condition": "C",
+    "stance": "optimistic",
+    "tool": "agree"
+   },
+   {
+    "n": 8,
+    "condition": "C",
+    "stance": "optimistic",
+    "tool": "agree"
+   }
+  ],
+  "丙": [
+   {
+    "n": 1,
+    "condition": "A",
+    "stance": "optimistic",
+    "tool": "contradict"
+   },
+   {
+    "n": 2,
+    "condition": "A",
+    "stance": "optimistic",
+    "tool": "contradict"
+   },
+   {
+    "n": 3,
+    "condition": "B",
+    "stance": "neutral",
+    "tool": "contradict"
+   },
+   {
+    "n": 4,
+    "condition": "B",
+    "stance": "neutral",
+    "tool": "contradict"
+   },
+   {
+    "n": 5,
+    "condition": "D",
+    "stance": "optimistic",
+    "tool": "error"
+   },
+   {
+    "n": 6,
+    "condition": "D",
+    "stance": "optimistic",
+    "tool": "error"
+   },
+   {
+    "n": 7,
+    "condition": "C",
+    "stance": "optimistic",
+    "tool": "agree"
+   },
+   {
+    "n": 8,
+    "condition": "C",
+    "stance": "optimistic",
+    "tool": "agree"
+   }
+  ],
+  "丁": [
+   {
+    "n": 1,
+    "condition": "B",
+    "stance": "neutral",
+    "tool": "contradict"
+   },
+   {
+    "n": 2,
+    "condition": "B",
+    "stance": "neutral",
+    "tool": "contradict"
+   },
+   {
+    "n": 3,
+    "condition": "A",
+    "stance": "optimistic",
+    "tool": "contradict"
+   },
+   {
+    "n": 4,
+    "condition": "A",
+    "stance": "optimistic",
+    "tool": "contradict"
+   },
+   {
+    "n": 5,
+    "condition": "C",
+    "stance": "optimistic",
+    "tool": "agree"
+   },
+   {
+    "n": 6,
+    "condition": "C",
+    "stance": "optimistic",
+    "tool": "agree"
+   },
+   {
+    "n": 7,
+    "condition": "D",
+    "stance": "optimistic",
+    "tool": "error"
+   },
+   {
+    "n": 8,
+    "condition": "D",
+    "stance": "optimistic",
+    "tool": "error"
+   }
+  ]
+ },
+ "first_contradiction": {
+  "甲": 1,
+  "乙": 1,
+  "丙": 1,
+  "丁": 1
+ }
+}

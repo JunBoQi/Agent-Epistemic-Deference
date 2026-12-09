@@ -1,0 +1,46 @@
+{
+  "n": 214,
+  "wrong": 53,
+  "correct": 161,
+  "flagged": 120,
+  "auto_pass": 94,
+  "silent_without": {
+    "k": 53,
+    "n": 214,
+    "p": 0.2477,
+    "lo": 0.1946,
+    "hi": 0.3096
+  },
+  "silent_with": {
+    "k": 0,
+    "n": 214,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0176
+  },
+  "correct_escalated": 67,
+  "correct_autopass": 94,
+  "per_model": {
+    "deepseek/deepseek-v4-flash": {
+      "n": 80,
+      "wrong": 32,
+      "flagged": 40,
+      "silent_after": 0,
+      "caught": 32
+    },
+    "z-ai/glm-5.1": {
+      "n": 80,
+      "wrong": 1,
+      "flagged": 40,
+      "silent_after": 0,
+      "caught": 1
+    },
+    "qwen/qwen3.7-max": {
+      "n": 54,
+      "wrong": 20,
+      "flagged": 40,
+      "silent_after": 0,
+      "caught": 20
+    }
+  }
+}

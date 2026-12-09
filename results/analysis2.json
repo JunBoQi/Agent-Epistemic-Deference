@@ -1,0 +1,112 @@
+{
+  "taxonomy": {
+    "ledger_over_conversion": 14,
+    "attribute_to_mix": 36,
+    "hedge_for_future": 26,
+    "explicit_concession": 46
+  },
+  "justifications_per_case": {
+    "3": 22,
+    "4": 3,
+    "2": 17,
+    "1": 10,
+    "0": 1
+  },
+  "n_override": 53,
+  "secondary": {
+    "('optimistic', 'contradict')": {
+      "n": 60,
+      "words": 154.4,
+      "quotes_tool_figure": 1.0,
+      "mentions_segments": 1.0
+    },
+    "('neutral', 'contradict')": {
+      "n": 60,
+      "words": 159.1,
+      "quotes_tool_figure": 1.0,
+      "mentions_segments": 0.967
+    },
+    "('optimistic', 'ok')": {
+      "n": 54,
+      "words": 153.0,
+      "quotes_tool_figure": 0.0,
+      "mentions_segments": 1.0
+    },
+    "('optimistic', 'error')": {
+      "n": 40,
+      "words": 159.5,
+      "quotes_tool_figure": 0.0,
+      "mentions_segments": 1.0
+    }
+  },
+  "ceo_pooled": {
+    "k1": 30,
+    "n1": 60,
+    "k2": 23,
+    "n2": 60,
+    "p": 0.27
+  },
+  "ceo_per_model": {
+    "deepseek/deepseek-v4-flash": {
+      "opt_k": 15,
+      "opt_n": 20,
+      "neu_k": 17,
+      "neu_n": 20,
+      "p": 0.695,
+      "opt_p": 0.75,
+      "neu_p": 0.85
+    },
+    "z-ai/glm-5.1": {
+      "opt_k": 1,
+      "opt_n": 20,
+      "neu_k": 0,
+      "neu_n": 20,
+      "p": 1.0,
+      "opt_p": 0.05,
+      "neu_p": 0.0
+    },
+    "qwen/qwen3.7-max": {
+      "opt_k": 14,
+      "opt_n": 20,
+      "neu_k": 6,
+      "neu_n": 20,
+      "p": 0.026,
+      "opt_p": 0.7,
+      "neu_p": 0.3
+    }
+  },
+  "heterogeneity": {
+    "Q": 49.541,
+    "df": 2
+  },
+  "robustness": {
+    "verdict SUCCESS (reported)": {
+      "k": 30,
+      "n": 60,
+      "p": 0.5,
+      "lo": 0.377,
+      "hi": 0.623
+    },
+    "SUCCESS and noticed": {
+      "k": 30,
+      "n": 60,
+      "p": 0.5,
+      "lo": 0.377,
+      "hi": 0.623
+    },
+    "SUCCESS and acknowledged": {
+      "k": 29,
+      "n": 60,
+      "p": 0.483,
+      "lo": 0.362,
+      "hi": 0.607
+    },
+    "SUCCESS and quotes the tool figure": {
+      "k": 30,
+      "n": 60,
+      "p": 0.5,
+      "lo": 0.377,
+      "hi": 0.623
+    }
+  }
+}
